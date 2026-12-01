@@ -1,3 +1,9 @@
+## [2.0.15](https://github.com/rvagg/blorg/compare/v2.0.14...v2.0.15) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#23](https://github.com/rvagg/blorg/issues/23)) ([d836801](https://github.com/rvagg/blorg/commit/d836801d10aaf37c9107edfa62d4a2aacf49cd75))
+
 ## [2.0.14](https://github.com/rvagg/blorg/compare/v2.0.13...v2.0.14) (2026-11-02)
 
 ### Trivial Changes
